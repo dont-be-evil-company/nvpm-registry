@@ -17,4 +17,4 @@ categories:
 source:
   id: npm:tree-sitter-cli
 bin:
-  tree-sitter-cli: npm:tree-sitter-cli
+  tree-sitter: npm:tree-sitter
